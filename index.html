@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17372f">
+  <meta name="description" content="A warm Christmas gift for Sherill, filled with memories and good wishes.">
+  <title>Merry Christmas, Sherill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <div id="snow-container" aria-hidden="true"></div>
+
+  <div class="music-controls" aria-label="Background music controls">
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Play Silent Night background music" title="Silent Night · Soft Piano">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span class="music-label">Play Silent Night</span>
+    </button>
+    <label class="volume-control" for="musicVolume">
+      <span aria-hidden="true">VOL</span>
+      <input id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.42" aria-label="Music volume">
+    </label>
+  </div>
+  <audio id="backgroundMusic" src="assets/audios/Silent Night Piano.mp3" loop preload="none"></audio>
+
+  <main id="app">
+    <!-- INTRO -->
+    <section class="welcome-screen screen" id="welcomeScreen">
+      <div class="hero-ornament" aria-hidden="true"><span>✦</span><i></i><span>✧</span></div>
+      <p class="eyebrow">A CHRISTMAS GIFT FOR YOU</p>
+      <p class="hero-kicker">A little gift, made with care</p>
+      <h1>Merry Christmas,<br><em>Sherill.</em></h1>
+      <p class="hero-copy">I hope this Christmas brings you happiness,<br class="desktop-only"> warmth, and many reasons to smile.</p>
+      <button class="button button-gold" id="openGift" type="button">Open your gift <span>♡</span></button>
+      <p class="hero-footnote">A little gift, just for you. ♡</p>
+      <div class="hero-bottom-mark" aria-hidden="true">✧ &nbsp; PEACE · JOY · LOVE &nbsp; ✧</div>
+    </section>
+
+    <!-- GIFT -->
+    <section class="gift-screen screen hidden" id="giftScreen">
+      <div class="section-intro">
+        <p class="eyebrow">01 — A CHRISTMAS SURPRISE</p>
+        <h2>A little gift,<br><em>just for you.</em></h2>
+        <p class="section-copy">I may not have a perfect gift, but I hope this one makes you smile.</p>
+      </div>
+      <button class="gift-box" id="giftBox" type="button" aria-label="Open the Christmas gift">
+        <span class="gift-shadow"></span>
+        <span class="gift-lid"><span class="gift-loop loop-left"></span><span class="gift-loop loop-right"></span></span>
+        <span class="gift-body"><span class="gift-ribbon"></span></span>
+        <span class="gift-bow">✧</span>
+      </button>
+      <p class="click-hint" id="clickHint">Tap the present to open it ♡</p>
+      <div class="gift-message hidden" id="giftMessage">
+        <span class="message-sparkle">✦</span>
+        <h3>A Christmas wish</h3>
+        <p>I hope your Christmas is filled with warmth, kindness, and little moments that make you happy.</p>
+        <button class="text-button" id="continueToMoments" type="button">See the memories <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="moments-screen hidden" id="momentsScreen">
+      <header class="memories-header">
+        <p class="eyebrow">02 — OUR MEMORIES</p>
+        <h2>Moments to <em>remember.</em></h2>
+        <p class="section-copy">A few photos, a few memories, and moments worth keeping.</p>
+        <div class="heading-rule"><span>✦</span></div>
+      </header>
+
+      <div class="photo-gallery" aria-label="Photo memories">
+        <button class="polaroid polaroid-one" type="button" data-caption="A moment worth remembering. ♡">
+          <span class="photo-wrap"><img src="assets/images/photo-03.jpg" alt="Memory photograph 1" loading="lazy"></span>
+          <span class="photo-caption">A moment to keep <i>♡</i></span>
+          <span class="photo-number">01</span>
+        </button>
+        <button class="polaroid polaroid-two" type="button" data-caption="A memory that brings a smile.">
+          <span class="photo-wrap"><img src="assets/images/photo-02.jpg" alt="Memory photograph 2" loading="lazy"></span>
+          <span class="photo-caption">A happy memory <i>✧</i></span>
+          <span class="photo-number">02</span>
+        </button>
+        <button class="polaroid polaroid-three" type="button" data-caption="Glad we have this memory.">
+          <span class="photo-wrap"><img src="assets/images/photo-01.jpg" alt="Memory photograph 3" loading="lazy"></span>
+          <span class="photo-caption">One to remember <i>♡</i></span>
+          <span class="photo-number">03</span>
+        </button>
+        <button class="polaroid polaroid-four" type="button" data-caption="A day worth remembering.">
+          <span class="photo-wrap"><img src="assets/images/photo-04.jpg" alt="Memory photograph 4" loading="lazy"></span>
+          <span class="photo-caption">A lovely day <i>✧</i></span>
+          <span class="photo-number">04</span>
+        </button>
+        <button class="polaroid polaroid-five" type="button" data-caption="Some moments stay with us.">
+          <span class="photo-wrap"><img src="assets/images/photo-05.jpg" alt="Memory photograph 5" loading="lazy"></span>
+          <span class="photo-caption">A little joy <i>♡</i></span>
+          <span class="photo-number">05</span>
+        </button>
+      </div>
+
+      <section class="memory-video-section">
+        <div class="video-copy">
+          <p class="eyebrow">03 — A SPECIAL MEMORY</p>
+          <h2>Some moments <em>stay with us.</em></h2>
+          <p class="section-copy">A little video to look back on. I hope it brings a happy smile.</p>
+        </div>
+        <div class="video-frame">
+          <div class="video-topline"><span>THE MEMORY ARCHIVE</span><span>PLAYBACK · 01</span></div>
+          <video id="memoryVideo" controls playsinline preload="metadata">
+            <source src="assets/videos/video-01.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+          <div class="video-bottomline"><span>Enjoy the Video!</span><span>WITH LOVE · ♡</span></div>
+        </div>
+        <p class="video-caption">A memory to look back on with a smile. ♡</p>
+      </section>
+
+      <section class="secret-section">
+        <p class="eyebrow">04 — A LITTLE NOTE</p>
+        <h2>Something I want<br><em>to say.</em></h2>
+        <p class="section-copy">There's a little Christmas note waiting for you.</p>
+        <button class="secret-card" id="secretButton" type="button" aria-expanded="false">
+          <span class="secret-seal">♡</span>
+          <span class="secret-label">A little note for you</span>
+          <span class="secret-hint">TAP TO REVEAL</span>
+        </button>
+        <p class="secret-message hidden" id="secretMessage">I hope your days are filled with happiness, kind people, and beautiful things. You deserve good things, Sherill. ♡</p>
+      </section>
+
+      <section class="letter-section">
+        <div class="letter-decoration" aria-hidden="true">✧</div>
+        <p class="eyebrow">05 — A CHRISTMAS WISH</p>
+        <h2>A wish from <em>the heart.</em></h2>
+        <p class="section-copy">A few words for you this Christmas.</p>
+        <button class="envelope" id="letterButton" type="button" aria-expanded="false" aria-label="Open Christmas letter">
+          <span class="envelope-back"></span>
+          <span class="letter-paper"><span>For Sherill</span><i>With warm wishes ♡</i></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">S</span>
+        </button>
+        <article class="letter-content hidden" id="letterContent">
+          <p class="letter-salutation">Dear Sherill,</p>
+          <p>Merry Christmas! I hope this Christmas brings you peace, happiness, and warmth. May the days ahead be filled with new opportunities, beautiful experiences, and plenty of reasons to smile.</p>
+          <p>Thank you for being part of these memories. I hope this little gift brings a smile to your face.</p>
+          <p class="letter-signoff">Take care, and have a wonderful Christmas.<br><span>With warm wishes, ♡</span></p>
+        </article>
+      </section>
+
+      <footer class="moments-footer">
+        <span class="footer-star">✦</span>
+        <p>Wishing you a warm and happy Christmas.</p>
+        <span class="footer-date">MERRY CHRISTMAS · MADE FOR SHERILL</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- PHOTO LIGHTBOX -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Close photo">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="prevPhoto" type="button" aria-label="Previous photo">‹</button>
+    <figure>
+      <img id="lightboxImage" src="" alt="Memory">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" id="nextPhoto" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
